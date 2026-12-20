@@ -1,0 +1,48 @@
+# Render Blueprint: Render PostgreSQL + Render Cron Job (NO always-running web service required)
+# Schedule: 02:30 UTC daily == 08:00 AM Asia/Kolkata (IST)
+
+services:
+  - type: cron
+    name: planly-daily-reminder
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    region: singapore
+    schedule: "30 2 * * *"
+    envVars:
+      - key: SPRING_PROFILES_ACTIVE
+        value: cron
+      - key: APP_TIMEZONE
+        value: Asia/Kolkata
+      - key: DEFAULT_SCHEDULE_SLUG
+        value: dsa-revision-short
+      - key: NOTIFICATION_ENABLED
+        value: "true"
+      - key: NOTIFICATION_MAX_ATTEMPTS
+        value: "3"
+      - key: NOTIFICATION_STALE_LOCK_MINUTES
+        value: "10"
+      # Render PostgreSQL JDBC URL — set DATABASE_URL as jdbc:postgresql://<host>:<port>/<db>?sslmode=require
+      - key: DATABASE_URL
+        sync: false
+      - key: DATABASE_USERNAME
+        fromDatabase:
+          name: planly-postgres
+          property: user
+      - key: DATABASE_PASSWORD
+        fromDatabase:
+          name: planly-postgres
+          property: password
+      # Gmail SMTP secrets (configure manually in Render Dashboard)
+      - key: MAIL_USERNAME
+        sync: false
+      - key: MAIL_PASSWORD
+        sync: false
+      - key: REMINDER_EMAIL_TO
+        sync: false
+
+databases:
+  - name: planly-postgres
+    region: singapore
+    databaseName: planly_notifier
+    user: planly
+    plan: free

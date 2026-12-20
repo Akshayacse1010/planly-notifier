@@ -1,0 +1,74 @@
+spring:
+  application:
+    name: planly-notifier
+  profiles:
+    default: api
+
+  datasource:
+    url: ${DATABASE_URL:jdbc:postgresql://localhost:5432/planly_notifier}
+    username: ${DATABASE_USERNAME:planly}
+    password: ${DATABASE_PASSWORD:planly}
+    hikari:
+      maximum-pool-size: ${DB_POOL_MAX_SIZE:5}
+      minimum-idle: 1
+      connection-timeout: 15000
+
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        jdbc:
+          time_zone: UTC
+        format_sql: false
+
+  flyway:
+    enabled: true
+    baseline-on-migrate: true
+    locations: classpath:db/migration
+
+  mail:
+    host: ${MAIL_HOST:smtp.gmail.com}
+    port: ${MAIL_PORT:587}
+    username: ${MAIL_USERNAME:}
+    password: ${MAIL_PASSWORD:}
+    properties:
+      mail:
+        smtp:
+          auth: ${MAIL_SMTP_AUTH:true}
+          starttls:
+            enable: ${MAIL_SMTP_STARTTLS:true}
+            required: ${MAIL_SMTP_STARTTLS_REQUIRED:true}
+          connectiontimeout: 10000
+          timeout: 15000
+          writetimeout: 15000
+
+  jackson:
+    serialization:
+      write-dates-as-timestamps: false
+
+app:
+  timezone: ${APP_TIMEZONE:Asia/Kolkata}
+  schedule:
+    default-slug: ${DEFAULT_SCHEDULE_SLUG:dsa-revision-short}
+  notification:
+    enabled: ${NOTIFICATION_ENABLED:true}
+    recipient: ${REMINDER_EMAIL_TO:}
+    from-address: ${MAIL_FROM:${MAIL_USERNAME:}}
+    from-name: ${MAIL_FROM_NAME:Planly DSA Reminder}
+    max-attempts: ${NOTIFICATION_MAX_ATTEMPTS:3}
+    initial-retry-delay-ms: ${NOTIFICATION_RETRY_DELAY_MS:1500}
+    retry-backoff-multiplier: ${NOTIFICATION_RETRY_BACKOFF:2.0}
+    stale-lock-minutes: ${NOTIFICATION_STALE_LOCK_MINUTES:10}
+    channel: EMAIL
+    dry-run: ${NOTIFICATION_DRY_RUN:false}
+  resources:
+    catalog-path: classpath:problem-links-catalog.json
+
+logging:
+  level:
+    root: INFO
+    com.planly.notifier: ${LOG_LEVEL:INFO}
+  pattern:
+    console: "%d{yyyy-MM-dd'T'HH:mm:ss.SSSXXX} level=%-5level logger=%logger{36} msg=\"%msg\"%n"

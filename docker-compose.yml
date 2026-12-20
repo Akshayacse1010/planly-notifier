@@ -1,0 +1,56 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: planly-postgres
+    environment:
+      POSTGRES_DB: planly_notifier
+      POSTGRES_USER: planly
+      POSTGRES_PASSWORD: planly
+    ports:
+      - "5432:5432"
+    volumes:
+      - planly_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U planly -d planly_notifier"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  # Run manually with: docker compose --profile app up api
+  api:
+    build: .
+    profiles: ["app"]
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      SPRING_PROFILES_ACTIVE: api
+      DATABASE_URL: jdbc:postgresql://postgres:5432/planly_notifier
+      DATABASE_USERNAME: planly
+      DATABASE_PASSWORD: planly
+      MAIL_USERNAME: ${MAIL_USERNAME:-}
+      MAIL_PASSWORD: ${MAIL_PASSWORD:-}
+      REMINDER_EMAIL_TO: ${REMINDER_EMAIL_TO:-}
+      APP_TIMEZONE: Asia/Kolkata
+    ports:
+      - "8080:8080"
+
+  # Run manually with: docker compose --profile jobs run --rm cron --reminder.dry-run=true
+  cron:
+    build: .
+    profiles: ["jobs"]
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      SPRING_PROFILES_ACTIVE: cron
+      DATABASE_URL: jdbc:postgresql://postgres:5432/planly_notifier
+      DATABASE_USERNAME: planly
+      DATABASE_PASSWORD: planly
+      MAIL_USERNAME: ${MAIL_USERNAME:-}
+      MAIL_PASSWORD: ${MAIL_PASSWORD:-}
+      REMINDER_EMAIL_TO: ${REMINDER_EMAIL_TO:-}
+      APP_TIMEZONE: Asia/Kolkata
+
+volumes:
+  planly_pgdata:

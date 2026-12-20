@@ -1,0 +1,308 @@
+[
+  {
+    "slug": "count-subarrays-with-given-sum",
+    "title": "Count subarrays with given sum",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/count-subarrays-with-given-sum"
+  },
+  {
+    "slug": "count-subarrays-with-given-xor-k",
+    "title": "Count subarrays with given xor K",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/count-subarrays-with-given-xor-k"
+  },
+  {
+    "slug": "kth-element-of-2-sorted-arrays",
+    "title": "Kth element of 2 sorted arrays",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/kth-element-of-2-sorted-arrays"
+  },
+  {
+    "slug": "longest-substring-without-repeating-characters",
+    "title": "Longest Substring Without Repeating Characters",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/longest-substring-without-repeating-characters"
+  },
+  {
+    "slug": "maximum-points-you-can-obtain-from-cards-",
+    "title": "Maximum Points You Can Obtain from Cards",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/maximum-points-you-can-obtain-from-cards-"
+  },
+  {
+    "slug": "max-consecutive-ones-iii",
+    "title": "Max Consecutive Ones III",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/max-consecutive-ones-iii"
+  },
+  {
+    "slug": "longest-repeating-character-replacement",
+    "title": "Longest Repeating Character Replacement",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/longest-repeating-character-replacement"
+  },
+  {
+    "slug": "longest-substring-with-at-most-k-distinct-characters",
+    "title": "Longest Substring With At Most K Distinct Characters",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/longest-substring-with-at-most-k-distinct-characters"
+  },
+  {
+    "slug": "minimum-window-substring-",
+    "title": "Minimum Window Substring",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/minimum-window-substring-"
+  },
+  {
+    "slug": "number-of-substrings-containing-all-three-characters",
+    "title": "Number of Substrings Containing All Three Characters",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/number-of-substrings-containing-all-three-characters"
+  },
+  {
+    "slug": "binary-subarrays-with-sum",
+    "title": "Binary Subarrays With Sum",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/binary-subarrays-with-sum"
+  },
+  {
+    "slug": "count-number-of-nice-subarrays",
+    "title": "Count number of Nice subarrays",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/count-number-of-nice-subarrays"
+  },
+  {
+    "slug": "power-set",
+    "title": "Power Set",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/power-set"
+  },
+  {
+    "slug": "generate-parentheses",
+    "title": "Generate Parentheses",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/generate-parentheses"
+  },
+  {
+    "slug": "letter-combinations-of-a-phone-number",
+    "title": "Letter Combinations of a Phone Number",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/letter-combinations-of-a-phone-number"
+  },
+  {
+    "slug": "combination-sum",
+    "title": "Combination Sum",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/combination-sum"
+  },
+  {
+    "slug": "combination-sum-ii",
+    "title": "Combination Sum II",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/combination-sum-ii"
+  },
+  {
+    "slug": "subsets-ii",
+    "title": "Subsets II",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/subsets-ii"
+  },
+  {
+    "slug": "palindrome-partitioning",
+    "title": "Palindrome partitioning",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/palindrome-partitioning"
+  },
+  {
+    "slug": "word-search",
+    "title": "Word Search",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/word-search"
+  },
+  {
+    "slug": "n-queen",
+    "title": "N Queen",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/n-queen"
+  },
+  {
+    "slug": "sudoko-solver",
+    "title": "Sudoku Solver",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/sudoko-solver"
+  },
+  {
+    "slug": "find-middle-of-linked-list",
+    "title": "Find Middle of Linked List",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/find-middle-of-linked-list"
+  },
+  {
+    "slug": "find-the-intersection-point-of-y-ll",
+    "title": "Find the intersection point of Y LL",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/find-the-intersection-point-of-y-ll"
+  },
+  {
+    "slug": "check-if-ll-is-palindrome-or-not",
+    "title": "Check if LL is palindrome or not",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/check-if-ll-is-palindrome-or-not"
+  },
+  {
+    "slug": "detect-a-loop-in-ll",
+    "title": "Detect a loop in LL",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/detect-a-loop-in-ll"
+  },
+  {
+    "slug": "remove-nth-node-from-the-back-of-the-ll",
+    "title": "Remove Nth node from the back of the LL",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/remove-nth-node-from-the-back-of-the-ll"
+  },
+  {
+    "slug": "find-the-starting-point-in-ll",
+    "title": "Find the starting point in LL",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/find-the-starting-point-in-ll"
+  },
+  {
+    "slug": "length-of-loop-in-ll",
+    "title": "Length of loop in LL",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/length-of-loop-in-ll"
+  },
+  {
+    "slug": "reverse-a-ll",
+    "title": "Reverse a LL",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/reverse-a-ll"
+  },
+  {
+    "slug": "merge-sorted-lists-",
+    "title": "Merge two Sorted Lists",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/merge-sorted-lists-"
+  },
+  {
+    "slug": "sort-a-ll-of-0's-1's-and-2's",
+    "title": "Sort a Linked List of 0's 1's and 2's",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/sort-a-ll-of-0's-1's-and-2's"
+  },
+  {
+    "slug": "add-two-numbers-in-ll",
+    "title": "Add two numbers in Linked List",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/add-two-numbers-in-ll"
+  },
+  {
+    "slug": "rotate-a-ll",
+    "title": "Rotate a LL",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/rotate-a-ll"
+  },
+  {
+    "slug": "sort-ll",
+    "title": "Sort LL",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/sort-ll"
+  },
+  {
+    "slug": "clone-a-ll-with-random-and-next-pointer",
+    "title": "Clone a LL with random and next pointer",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/clone-a-ll-with-random-and-next-pointer"
+  },
+  {
+    "slug": "reverse-ll-in-group-of-given-size-k",
+    "title": "Reverse LL in group of given size K",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/reverse-ll-in-group-of-given-size-k"
+  },
+  {
+    "slug": "flattening-of-ll",
+    "title": "Flattening of LL",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/flattening-of-ll"
+  },
+  {
+    "slug": "next-greater-element",
+    "title": "Next Greater Element",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/next-greater-element"
+  },
+  {
+    "slug": "next-greater-element---2",
+    "title": "Next Greater Element - 2",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/next-greater-element---2"
+  },
+  {
+    "slug": "stock-span-problem",
+    "title": "Stock span problem",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/stock-span-problem"
+  },
+  {
+    "slug": "sum-of-subarray-minimums",
+    "title": "Sum of Subarray Minimums",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/sum-of-subarray-minimums"
+  },
+  {
+    "slug": "sliding-window-maximum",
+    "title": "Sliding Window Maximum",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/sliding-window-maximum"
+  },
+  {
+    "slug": "lru-cache",
+    "title": "LRU Cache",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/lru-cache"
+  },
+  {
+    "slug": "lfu-cache",
+    "title": "LFU Cache",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/lfu-cache"
+  },
+  {
+    "slug": "palindrome-partitioning-ii-",
+    "title": "Palindrome partitioning II",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/palindrome-partitioning-ii-"
+  },
+  {
+    "slug": "power-set-bit-manipulation",
+    "title": "Power Set Bit Manipulation",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/power-set-bit-manipulation"
+  },
+  {
+    "slug": "count-subarrays-with-given-sum",
+    "title": "Subarray Sum Equals K",
+    "source": "LEETCODE",
+    "url": "https://leetcode.com/problems/subarray-sum-equals-k/"
+  },
+  {
+    "slug": "longest-substring-without-repeating-characters",
+    "title": "Longest Substring Without Repeating Characters",
+    "source": "LEETCODE",
+    "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/"
+  },
+  {
+    "slug": "maximum-points-you-can-obtain-from-cards-",
+    "title": "Maximum Points You Can Obtain from Cards",
+    "source": "LEETCODE",
+    "url": "https://leetcode.com/problems/maximum-points-you-can-obtain-from-cards/"
+  },
+  {
+    "slug": "max-consecutive-ones-iii",
+    "title": "Max Consecutive Ones III",
+    "source": "LEETCODE",
+    "url": "https://leetcode.com/problems/max-consecutive-ones-iii/"
+  }
+]

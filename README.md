@@ -18,7 +18,7 @@ The supplied Planly JSON (`data/planly-schedule.json`, slug `dsa-revision-short`
 | Individual DSA tasks | **152** unique `task_id` / `content_id` entries |
 | Total estimated time | **3,269 minutes** (exact match across task sums, day sums, sprint sums, and `header.total_est_minutes`) |
 | Flags present in initial JSON | `is_revision=false`, `is_carried_forward=false`, `is_backlog=false` (persisted for future re-imports) |
-| Verified problem links bundled | **47 TUF** (`takeuforward.org/practice/dsa/...`) + **4 LeetCode** fallback entries (zero invented URLs) |
+| Verified problem links bundled | **152/152 TUF** (`takeuforward.org/practice/dsa/...`) + **4 LeetCode** fallback entries (zero invented URLs) |
 
 > **Data quirk discovered during inspection:** Several Planly titles contain leading/trailing whitespace (e.g., `" Max Consecutive Ones III"`, `"Maximum Points You Can Obtain from Cards "`) and several TUF slugs end with `-` or contain typos (e.g., `sudoko-solver`, `maximum-points-you-can-obtain-from-cards-`). The parser trims incidental title whitespace while preserving `content_slug` verbatim, and the resolver **only** assigns URLs verified in `problem-links-catalog.json` (leaving unverified problems honestly `UNLINKED`).
 
@@ -293,11 +293,34 @@ Runs JUnit 5 unit tests and **Testcontainers PostgreSQL 16 + GreenMail SMTP** in
 
 ---
 
-## 10. Manual Steps Still Required
+### Free Alternative: GitHub Actions Cron + Neon PostgreSQL (`.github/workflows/daily-reminder.yml`)
 
-- Configure real `MAIL_USERNAME`, `MAIL_PASSWORD` (Gmail App Password), and `REMINDER_EMAIL_TO` (real email delivery has only been verified against a local GreenMail SMTP server in integration tests, not live Gmail SMTP).
-- Provision the Render PostgreSQL & Cron Job using `render.yaml` and run the initial schedule import against it.
-- Optionally expand `src/main/resources/problem-links-catalog.json` (or call `PUT /api/v1/tasks/{taskId}/resource-link`) to populate verified links for the remaining unlinked tasks beyond the initial 47 verified TUF entries.
+Runs daily at `30 2 * * *` UTC (**08:00 AM IST**) at \$0/month, with one-click manual triggers via `workflow_dispatch` (optional `date` and `dry_run` inputs).
+
+1. Create a free PostgreSQL database on [neon.tech](https://neon.tech).
+2. In your GitHub repo → **Settings → Secrets and variables → Actions → New repository secret**, add:
+   - `DATABASE_URL`: `jdbc:postgresql://<neon-host>/neondb?sslmode=require` (must start with `jdbc:`)
+   - `DATABASE_USERNAME`
+   - `DATABASE_PASSWORD`
+   - `MAIL_USERNAME`
+   - `MAIL_PASSWORD` (16-character Gmail App Password)
+   - `REMINDER_EMAIL_TO`
+3. Run the initial schedule import once against Neon (from your Mac, pointing `DATABASE_URL`/`USERNAME`/`PASSWORD` at Neon):
+   ```bash
+   mvn spring-boot:run -Dspring-boot.run.profiles=api
+   curl -X POST http://localhost:8080/api/v1/schedules/import \
+     -H "Content-Type: application/json" --data-binary @data/planly-schedule.json
+   ```
+   *(All 152 tasks resolve to verified TUF links automatically on import.)*
+4. Test via GitHub → **Actions → Daily DSA Reminder → Run workflow**.
+
+---
+
+## 10. Status & Remaining Setup
+
+- **Live Gmail SMTP delivery:** Confirmed working (real test email received).
+- **Verified problem links:** **152/152** Planly tasks mapped to verified Take U Forward URLs (plus 4 LeetCode fallback entries). If you already imported before this update, call `POST /api/v1/tasks/resolve-links` to populate the remaining 105 tasks in your local DB.
+- **Cloud automation:** Create your Neon PostgreSQL DB, add the 6 GitHub Secrets above, and import `data/planly-schedule.json` once into Neon (or deploy via `render.yaml` if you prefer Render Cron Jobs).
 
 ---
 

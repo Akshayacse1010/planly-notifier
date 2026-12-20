@@ -252,10 +252,52 @@
     "url": "https://takeuforward.org/practice/dsa/sum-of-subarray-minimums"
   },
   {
+    "slug": "sum-of-subarray-ranges",
+    "title": "Sum of Subarray Ranges",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/sum-of-subarray-ranges"
+  },
+  {
+    "slug": "remove-k-digits",
+    "title": "Remove K Digits",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/remove-k-digits"
+  },
+  {
     "slug": "sliding-window-maximum",
     "title": "Sliding Window Maximum",
     "source": "TUF",
     "url": "https://takeuforward.org/practice/dsa/sliding-window-maximum"
+  },
+  {
+    "slug": "largest-rectangle-in-a-histogram",
+    "title": "Largest rectangle in a histogram",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/largest-rectangle-in-a-histogram"
+  },
+  {
+    "slug": "maximum-rectangles",
+    "title": "Maximum Rectangles",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/maximum-rectangles"
+  },
+  {
+    "slug": "implement-min-stack",
+    "title": "Implement Min Stack",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/implement-min-stack"
+  },
+  {
+    "slug": "asteroid-collision",
+    "title": "Asteroid Collision",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/asteroid-collision"
+  },
+  {
+    "slug": "celebrity-problem",
+    "title": "Celebrity Problem",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/celebrity-problem"
   },
   {
     "slug": "lru-cache",
@@ -270,16 +312,604 @@
     "url": "https://takeuforward.org/practice/dsa/lfu-cache"
   },
   {
+    "slug": "jump-game---i",
+    "title": "Jump Game - I",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/jump-game---i"
+  },
+  {
+    "slug": "valid-paranthesis-checker",
+    "title": "Valid Parenthesis Checker",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/valid-paranthesis-checker"
+  },
+  {
+    "slug": "candy",
+    "title": "Candy",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/candy"
+  },
+  {
+    "slug": "n-meetings-in-one-room",
+    "title": "N meetings in one room",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/n-meetings-in-one-room"
+  },
+  {
+    "slug": "insert-interval",
+    "title": "Insert Interval",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/insert-interval"
+  },
+  {
+    "slug": "non-overlapping-intervals",
+    "title": "Non-overlapping Intervals",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/non-overlapping-intervals"
+  },
+  {
+    "slug": "minimum-number-of-platforms-required-for-a-railway",
+    "title": "Minimum number of platforms required for a railway",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/minimum-number-of-platforms-required-for-a-railway"
+  },
+  {
+    "slug": "job-sequencing-problem",
+    "title": "Job sequencing Problem",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/job-sequencing-problem"
+  },
+  {
+    "slug": "heapify-algorithm",
+    "title": "Heapify Algorithm",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/heapify-algorithm"
+  },
+  {
+    "slug": "build-heap-from-a-given-array",
+    "title": "Build heap from a given Array",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/build-heap-from-a-given-array"
+  },
+  {
+    "slug": "implement-min-heap",
+    "title": "Implement Min Heap",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/implement-min-heap"
+  },
+  {
+    "slug": "k-th-largest-element-in-an-array",
+    "title": "K-th Largest element in an array",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/k-th-largest-element-in-an-array"
+  },
+  {
+    "slug": "find-median-from-data-stream",
+    "title": "Find Median from Data Stream",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/find-median-from-data-stream"
+  },
+  {
+    "slug": "level-order-traversal",
+    "title": "Level Order Traversal",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/level-order-traversal"
+  },
+  {
+    "slug": "maximum-width-of-bt",
+    "title": "Maximum Width of BT",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/maximum-width-of-bt"
+  },
+  {
+    "slug": "right-left-view-of-bt",
+    "title": "Right/Left View of BT",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/right-left-view-of-bt"
+  },
+  {
+    "slug": "top-view-of-bt",
+    "title": "Top View of BT",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/top-view-of-bt"
+  },
+  {
+    "slug": "print-all-nodes-at-a-distance-of-k-in-bt",
+    "title": "Print all nodes at a distance of K in BT",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/print-all-nodes-at-a-distance-of-k-in-bt"
+  },
+  {
+    "slug": "minimum-time-taken-to-burn-the-bt-from-a-given-node",
+    "title": "Minimum time taken to burn the BT from a given Node",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/minimum-time-taken-to-burn-the-bt-from-a-given-node"
+  },
+  {
+    "slug": "vertical-order-traversal",
+    "title": "Vertical Order Traversal",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/vertical-order-traversal"
+  },
+  {
+    "slug": "print-root-to-leaf-path-in-bt",
+    "title": "Print root to leaf path in BT",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/print-root-to-leaf-path-in-bt"
+  },
+  {
+    "slug": "diameter-of-binary-tree",
+    "title": "Diameter of Binary Tree",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/diameter-of-binary-tree"
+  },
+  {
+    "slug": "lca-in-bt",
+    "title": "Lowest Common Ancestor in BT",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/lca-in-bt"
+  },
+  {
+    "slug": "boundary-traversal",
+    "title": "Boundary Traversal",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/boundary-traversal"
+  },
+  {
+    "slug": "construct-a-bt-from-preorder-and-inorder",
+    "title": "Construct a BT from Preorder and Inorder",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/construct-a-bt-from-preorder-and-inorder"
+  },
+  {
+    "slug": "morris-inorder-traversal-",
+    "title": "Morris Inorder Traversal",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/morris-inorder-traversal-"
+  },
+  {
+    "slug": "maximum-path-sum-",
+    "title": "Maximum path sum",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/maximum-path-sum-"
+  },
+  {
+    "slug": "serialize-and-de-serialize-bt",
+    "title": "Serialize and De-serialize BT",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/serialize-and-de-serialize-bt"
+  },
+  {
+    "slug": "insert-a-given-node-in-bst",
+    "title": "Insert a given node in BST",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/insert-a-given-node-in-bst"
+  },
+  {
+    "slug": "lca-in-bst",
+    "title": "LCA in BST",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/lca-in-bst"
+  },
+  {
+    "slug": "delete-a-node-in-bst",
+    "title": "Delete a node in BST",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/delete-a-node-in-bst"
+  },
+  {
+    "slug": "inorder-successor-and-predecessor-in-bst",
+    "title": "Inorder successor and predecessor in BST",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/inorder-successor-and-predecessor-in-bst"
+  },
+  {
+    "slug": "kth-smallest-and-largest-element-in-bst",
+    "title": "Kth Smallest and Largest element in BST",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/kth-smallest-and-largest-element-in-bst"
+  },
+  {
+    "slug": "check-if-a-tree-is-a-bst-or-not",
+    "title": "Check if a tree is a BST or not",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/check-if-a-tree-is-a-bst-or-not"
+  },
+  {
+    "slug": "construct-a-bst-from-a-preorder-traversal",
+    "title": "Construct a BST from a preorder traversal",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/construct-a-bst-from-a-preorder-traversal"
+  },
+  {
+    "slug": "two-sum-in-bst",
+    "title": "Two sum in BST",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/two-sum-in-bst"
+  },
+  {
+    "slug": "correct-bst-with-two-nodes-swapped",
+    "title": "Correct BST with two nodes swapped",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/correct-bst-with-two-nodes-swapped"
+  },
+  {
+    "slug": "largest-bst-in-binary-tree",
+    "title": "Largest BST in Binary Tree",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/largest-bst-in-binary-tree"
+  },
+  {
+    "slug": "flood-fill-algorithm",
+    "title": "Flood fill algorithm",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/flood-fill-algorithm"
+  },
+  {
+    "slug": "number-of-islands",
+    "title": "Number of islands",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/number-of-islands"
+  },
+  {
+    "slug": "rotten-oranges",
+    "title": "Rotten Oranges",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/rotten-oranges"
+  },
+  {
+    "slug": "distance-of-nearest-cell-having-one",
+    "title": "Distance of nearest cell having one",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/distance-of-nearest-cell-having-one"
+  },
+  {
+    "slug": "surrounded-regions",
+    "title": "Surrounded Regions",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/surrounded-regions"
+  },
+  {
+    "slug": "number-of-distinct-islands",
+    "title": "Number of distinct islands",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/number-of-distinct-islands"
+  },
+  {
+    "slug": "detect-a-cycle-in-an-undirected-graph",
+    "title": "Detect a cycle in an undirected graph",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/detect-a-cycle-in-an-undirected-graph"
+  },
+  {
+    "slug": "bipartite-graph",
+    "title": "Bipartite graph",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/bipartite-graph"
+  },
+  {
+    "slug": "detect-a-cycle-in-a-directed-graph",
+    "title": "Detect a cycle in a directed graph",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/detect-a-cycle-in-a-directed-graph"
+  },
+  {
+    "slug": "topological-sort-or-kahns-algorithm",
+    "title": "Topological sort or Kahn's algorithm",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/topological-sort-or-kahns-algorithm"
+  },
+  {
+    "slug": "course-schedule-ii",
+    "title": "Course Schedule II",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/course-schedule-ii"
+  },
+  {
+    "slug": "alient-dictionary",
+    "title": "Alien Dictionary",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/alient-dictionary"
+  },
+  {
+    "slug": "kosaraju's-algorithm",
+    "title": "Kosaraju's algorithm",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/kosaraju's-algorithm"
+  },
+  {
+    "slug": "bridges-in-graph",
+    "title": "Bridges in graph",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/bridges-in-graph"
+  },
+  {
+    "slug": "articulation-point-in-graph",
+    "title": "Articulation point in graph",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/articulation-point-in-graph"
+  },
+  {
+    "slug": "shortest-path-in-undirected-graph-with-unit-weights",
+    "title": "Shortest path in undirected graph with unit weights",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/shortest-path-in-undirected-graph-with-unit-weights"
+  },
+  {
+    "slug": "shortest-path-in-dag",
+    "title": "Shortest path in DAG",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/shortest-path-in-dag"
+  },
+  {
+    "slug": "dijkstra's-algorithm",
+    "title": "Dijkstra's algorithm",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/dijkstra%27s-algorithm"
+  },
+  {
+    "slug": "path-with-minimum-effort",
+    "title": "Path with minimum effort",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/path-with-minimum-effort"
+  },
+  {
+    "slug": "cheapest-flight-within-k-stops",
+    "title": "Cheapest flight within K stops",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/cheapest-flight-within-k-stops"
+  },
+  {
+    "slug": "bellman-ford-algorithm",
+    "title": "Bellman ford algorithm",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/bellman-ford-algorithm"
+  },
+  {
+    "slug": "floyd-warshall-algorithm",
+    "title": "Floyd warshall algorithm",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/floyd-warshall-algorithm"
+  },
+  {
+    "slug": "word-ladder-i",
+    "title": "Word ladder I",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/word-ladder-i"
+  },
+  {
+    "slug": "word-ladder-ii",
+    "title": "Word ladder II",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/word-ladder-ii"
+  },
+  {
+    "slug": "disjoint-set-",
+    "title": "Disjoint Set",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/disjoint-set-"
+  },
+  {
+    "slug": "find-the-mst-weight",
+    "title": "Find the MST weight",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/find-the-mst-weight"
+  },
+  {
+    "slug": "number-of-operations-to-make-network-connected",
+    "title": "Number of operations to make network connected",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/number-of-operations-to-make-network-connected"
+  },
+  {
+    "slug": "number-of-islands-ii",
+    "title": "Number of islands II",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/number-of-islands-ii"
+  },
+  {
+    "slug": "making-a-large-island",
+    "title": "Making a large island",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/making-a-large-island"
+  },
+  {
+    "slug": "frog-jump-with-k-distances",
+    "title": "Frog jump with K distances",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/frog-jump-with-k-distances"
+  },
+  {
+    "slug": "house-robber",
+    "title": "House robber",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/house-robber"
+  },
+  {
+    "slug": "ninja's-training",
+    "title": "Ninja's training",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/ninja's-training"
+  },
+  {
+    "slug": "unique-paths-ii",
+    "title": "Unique paths II",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/unique-paths-ii"
+  },
+  {
+    "slug": "best-time-to-buy-and-sell-stock-with-cooldown-and-transaction-fees",
+    "title": "Best time to buy and sell stock with transaction fees",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/best-time-to-buy-and-sell-stock-with-cooldown-and-transaction-fees"
+  },
+  {
+    "slug": "best-time-to-buy-and-sell-stock-iv",
+    "title": "Best time to buy and sell stock IV",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/best-time-to-buy-and-sell-stock-iv"
+  },
+  {
+    "slug": "0-and-1-knapsack",
+    "title": "0 and 1 Knapsack",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/0-and-1-knapsack"
+  },
+  {
+    "slug": "partition-a-set-into-two-subsets-with-minimum-absolute-sum-difference",
+    "title": "Partition a set into two subsets with minimum absolute sum difference",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/partition-a-set-into-two-subsets-with-minimum-absolute-sum-difference"
+  },
+  {
+    "slug": "target-sum",
+    "title": "Target sum",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/target-sum"
+  },
+  {
+    "slug": "coin-change-ii",
+    "title": "Coin change II",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/coin-change-ii"
+  },
+  {
+    "slug": "longest-common-subsequence",
+    "title": "Longest common subsequence",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/longest-common-subsequence"
+  },
+  {
+    "slug": "longest-common-substring",
+    "title": "Longest common substring",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/longest-common-substring"
+  },
+  {
+    "slug": "longest-palindromic-subsequence",
+    "title": "Longest palindromic subsequence",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/longest-palindromic-subsequence"
+  },
+  {
+    "slug": "longest-increasing-subsequence",
+    "title": "Longest Increasing Subsequence",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/longest-increasing-subsequence"
+  },
+  {
+    "slug": "number-of-longest-increasing-subsequences",
+    "title": "Number of Longest Increasing Subsequences",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/number-of-longest-increasing-subsequences"
+  },
+  {
+    "slug": "edit-distance",
+    "title": "Edit distance",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/edit-distance"
+  },
+  {
+    "slug": "wildcard-matching",
+    "title": "Wildcard matching",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/wildcard-matching"
+  },
+  {
+    "slug": "matrix-chain-multiplication",
+    "title": "Matrix chain multiplication",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/matrix-chain-multiplication"
+  },
+  {
     "slug": "palindrome-partitioning-ii-",
     "title": "Palindrome partitioning II",
     "source": "TUF",
     "url": "https://takeuforward.org/practice/dsa/palindrome-partitioning-ii-"
   },
   {
+    "slug": "trie-implementation-and-advanced-operations",
+    "title": "Trie Implementation and Advanced Operations",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/trie-implementation-and-advanced-operations"
+  },
+  {
+    "slug": "longest-word-with-all-prefixes",
+    "title": "Longest Word with All Prefixes",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/longest-word-with-all-prefixes"
+  },
+  {
+    "slug": "number-of-distinct-substrings-in-a-string",
+    "title": "Number of distinct substrings in a string",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/number-of-distinct-substrings-in-a-string"
+  },
+  {
+    "slug": "maximum-xor-of-two-numbers-in-an-array",
+    "title": "Maximum XOR of two numbers in an array",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/maximum-xor-of-two-numbers-in-an-array"
+  },
+  {
+    "slug": "maximum-xor-with-an-element-from-an-array",
+    "title": "Maximum Xor with an element from an array",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/maximum-xor-with-an-element-from-an-array"
+  },
+  {
+    "slug": "rabin-karp-algorithm",
+    "title": "Rabin Karp Algorithm",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/rabin-karp-algorithm"
+  },
+  {
+    "slug": "z-function",
+    "title": "Z function",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/z-function"
+  },
+  {
+    "slug": "kmp-algorithm-or-lps-array",
+    "title": "KMP Algorithm or LPS array",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/kmp-algorithm-or-lps-array"
+  },
+  {
+    "slug": "shortest-palindrome",
+    "title": "Shortest Palindrome",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/shortest-palindrome"
+  },
+  {
     "slug": "power-set-bit-manipulation",
     "title": "Power Set Bit Manipulation",
     "source": "TUF",
     "url": "https://takeuforward.org/practice/dsa/power-set-bit-manipulation"
+  },
+  {
+    "slug": "single-number---ii",
+    "title": "Single Number - II",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/single-number---ii"
+  },
+  {
+    "slug": "single-number---iii",
+    "title": "Single Number - III",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/single-number---iii"
+  },
+  {
+    "slug": "find-the-repeating-and-missing-number",
+    "title": "Find the repeating and missing number",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/find-the-repeating-and-missing-number"
+  },
+  {
+    "slug": "print-all-primes-till-n",
+    "title": "Print all primes till N",
+    "source": "TUF",
+    "url": "https://takeuforward.org/practice/dsa/print-all-primes-till-n"
   },
   {
     "slug": "count-subarrays-with-given-sum",

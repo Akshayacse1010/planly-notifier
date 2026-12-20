@@ -1,0 +1,66 @@
+name: Daily DSA Reminder
+
+on:
+  schedule:
+    # 02:30 UTC daily == 08:00 AM Asia/Kolkata (IST)
+    - cron: "30 2 * * *"
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Optional target date override (YYYY-MM-DD, defaults to today in Asia/Kolkata)"
+        required: false
+        type: string
+      dry_run:
+        description: "Compose and validate without sending email"
+        required: false
+        default: false
+        type: boolean
+
+concurrency:
+  group: planly-daily-reminder
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  send-reminder:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+          cache: maven
+
+      - name: Build application JAR
+        run: mvn -B -DskipTests package
+
+      - name: Execute daily reminder (cron profile)
+        env:
+          SPRING_PROFILES_ACTIVE: cron
+          APP_TIMEZONE: Asia/Kolkata
+          DEFAULT_SCHEDULE_SLUG: dsa-revision-short
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          DATABASE_USERNAME: ${{ secrets.DATABASE_USERNAME }}
+          DATABASE_PASSWORD: ${{ secrets.DATABASE_PASSWORD }}
+          MAIL_USERNAME: ${{ secrets.MAIL_USERNAME }}
+          MAIL_PASSWORD: ${{ secrets.MAIL_PASSWORD }}
+          REMINDER_EMAIL_TO: ${{ secrets.REMINDER_EMAIL_TO }}
+          INPUT_DATE: ${{ inputs.date }}
+          INPUT_DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          ARGS=""
+          if [ -n "$INPUT_DATE" ]; then
+            ARGS="$ARGS --reminder.date=$INPUT_DATE"
+          fi
+          if [ "$INPUT_DRY_RUN" = "true" ]; then
+            ARGS="$ARGS --reminder.dry-run=true"
+          fi
+          echo "Running cron job args: $ARGS"
+          java -jar target/planly-notifier-*.jar $ARGS

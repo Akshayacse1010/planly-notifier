@@ -127,7 +127,7 @@ class PlanlyPlatformIntegrationTest {
         assertThat(first.daysUpserted()).isEqualTo(68);
         assertThat(first.tasksCreated()).isEqualTo(152);
         assertThat(first.tasksUpdated()).isEqualTo(0);
-        assertThat(first.linksResolved()).isGreaterThanOrEqualTo(40);
+        assertThat(first.linksResolved()).isEqualTo(152);
         assertThat(first.totalEstimatedMinutes()).isEqualTo(3269);
 
         // Mark one task completed in our app

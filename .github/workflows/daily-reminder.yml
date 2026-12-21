@@ -2,8 +2,12 @@ name: Daily DSA Reminder
 
 on:
   schedule:
-    # 02:30 UTC daily == 08:00 AM Asia/Kolkata (IST)
-    - cron: "30 2 * * *"
+    # Off-peak UTC slots to avoid GitHub Actions :00/:30 queue delays/drops.
+    # Safe to fire multiple times: PostgreSQL UNIQUE(date, recipient, channel)
+    # enforces idempotency so only the first successful run sends the email.
+    - cron: "17 2 * * *"   # 07:47 AM IST (primary)
+    - cron: "47 2 * * *"   # 08:17 AM IST (backup)
+    - cron: "23 3 * * *"   # 08:53 AM IST (final safety net)
   workflow_dispatch:
     inputs:
       date:
